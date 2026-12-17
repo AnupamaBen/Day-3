@@ -1,3 +1,22 @@
 import { Routes } from '@angular/router';
+import { Home } from './home/home';
+import { Home1 } from './home1/home1';
+import { About } from './about/about';
+import { Contact } from './contact/contact';
+import { Product } from './product/product';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+    {
+        path:"", component:Home1
+    },
+    {
+        path:"about", component:About
+    },
+    {
+        path:"contact", component:Contact
+    },
+     {
+        path:"product", component:Product
+    },
+    
+];
